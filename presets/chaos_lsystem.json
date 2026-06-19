@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "global": {
+    "bpm": 96.0,
+    "time_sig_num": 4,
+    "time_sig_den": 4,
+    "num_bars": 8,
+    "max_notes": 80,
+    "color_mode": "velocity",
+    "loop": true,
+    "program": 0,
+    "separate_tracks": true
+  },
+  "layers": [
+    {
+      "name": "Chaos Lead",
+      "enabled": true,
+      "source_type": "logistic",
+      "source_params": {
+        "r": 3.9,
+        "x0": 0.42,
+        "discard": 10
+      },
+      "music": {
+        "scale": "Harmonic Minor",
+        "key": "E",
+        "octave_min": 3,
+        "octave_max": 5,
+        "velocity_min": 60,
+        "velocity_max": 120,
+        "gate": 0.9
+      },
+      "rhythm": {
+        "mode": "uniform",
+        "base_length": "1/8",
+        "multipliers": [
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        "secondary_source": "sine",
+        "secondary_params": {
+          "frequency": 2.0,
+          "amplitude": 1.0,
+          "phase": 0.0,
+          "offset": 0.0
+        }
+      }
+    },
+    {
+      "name": "L-System Texture",
+      "enabled": true,
+      "source_type": "lsystem",
+      "source_params": {
+        "axiom": "F",
+        "rules": "F=F+F--F+F",
+        "iterations": 3,
+        "angle_step": 1
+      },
+      "music": {
+        "scale": "Minor Pentatonic",
+        "key": "E",
+        "octave_min": 5,
+        "octave_max": 6,
+        "velocity_min": 40,
+        "velocity_max": 80,
+        "gate": 0.6
+      },
+      "rhythm": {
+        "mode": "derived",
+        "base_length": "1/16",
+        "multipliers": [
+          1.0,
+          2.0,
+          3.0
+        ],
+        "secondary_source": "sine",
+        "secondary_params": {
+          "frequency": 2.0,
+          "amplitude": 1.0,
+          "phase": 0.0,
+          "offset": 0.0
+        }
+      }
+    }
+  ]
+}

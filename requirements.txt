@@ -1,0 +1,16 @@
+# Core dependencies
+numpy>=1.24
+mido>=1.3
+PySide6>=6.6
+pyqtgraph>=0.13
+
+# Optional: enables in-app audio preview through a SoundFont (.sf2).
+# Without it, Math MIDI Studio still runs normally - the piano roll,
+# generation, and MIDI export all work; only the "Play" button will be
+# silent (the transport and playhead still operate).
+#
+# pyfluidsynth also requires the native FluidSynth library to be
+# installed on your system (e.g. `apt install fluidsynth` on Debian/
+# Ubuntu, `brew install fluid-synth` on macOS, or the FluidSynth
+# Windows binaries).
+# pyfluidsynth>=1.3

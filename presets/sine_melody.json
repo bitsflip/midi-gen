@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "global": {
+    "bpm": 110.0,
+    "time_sig_num": 4,
+    "time_sig_den": 4,
+    "num_bars": 4,
+    "max_notes": 64,
+    "color_mode": "velocity",
+    "loop": true,
+    "program": 0,
+    "separate_tracks": true
+  },
+  "layers": [
+    {
+      "name": "Sine Melody",
+      "enabled": true,
+      "source_type": "sine",
+      "source_params": {
+        "frequency": 2.0,
+        "amplitude": 1.0,
+        "phase": 0.0,
+        "offset": 0.0
+      },
+      "music": {
+        "scale": "Major (Ionian)",
+        "key": "C",
+        "octave_min": 3,
+        "octave_max": 5,
+        "velocity_min": 55,
+        "velocity_max": 100,
+        "gate": 0.85
+      },
+      "rhythm": {
+        "mode": "uniform",
+        "base_length": "1/8",
+        "multipliers": [
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        "secondary_source": "sine",
+        "secondary_params": {
+          "frequency": 2.0,
+          "amplitude": 1.0,
+          "phase": 0.0,
+          "offset": 0.0
+        }
+      }
+    }
+  ]
+}
